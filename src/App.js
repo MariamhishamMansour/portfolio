@@ -384,7 +384,9 @@ const Portfolio = () => {
               Send Email
             </a>
             <a
-              href="#"
+              href="https://www.linkedin.com/in/mariamhmansour"
+              target="_blank"
+              rel="noopener noreferrer"
               className="border border-purple-400 hover:bg-purple-400 hover:text-slate-900 px-8 py-3 rounded-full font-semibold transition-all inline-flex items-center gap-2"
             >
               <Linkedin size={20} />
@@ -398,7 +400,7 @@ const Portfolio = () => {
       <footer className="py-8 px-6 border-t border-slate-700">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-gray-400">
-            © 2024 Mariam Mansour. Built with React and Tailwind CSS.
+            © 2025 Mariam Mansour.
           </p>
         </div>
       </footer>
